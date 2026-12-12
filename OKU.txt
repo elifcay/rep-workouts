@@ -1,19 +1,19 @@
-REP. — V1.1
+REP. V1.3 — güncelleme
 
-ÖNİZLEME: index.html dosyasını bilgisayarda tarayıcıyla aç. Telefonun dosya önizleyicisinde JavaScript ve yerel kayıt desteği değişebilir. Asıl kullanım için HTTPS yayını önerilir.
+GitHub Pages: Bu ZIP içindeki dosyaları mevcut repository ana dizinine yükle (eskilerinin üzerine). Aynı URL ve aynı cihazda mevcut yerel kayıt anahtarı korunur. Önce Ayarlar > Yedeği indir ile kayıtlarını yedekle. Uygulamayı kapatıp internet varken yeniden aç; gerekirse ikinci kez aç. iOS mevcut ana ekran ikonunu önbellekte tutabilir. İkon değişmezse yedeği aldıktan sonra yeni sürümü doğrula ve gerekirse ana ekran kısayolunu yeniden ekle; verileri geri yüklemek gerekebilir.
 
-YAYINLAMA (GitHub Pages):
-1. ZIP'i çıkar. GitHub'da yeni, public bir repository oluştur (örn. evde30).
-2. Bu klasörün içindeki index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png ve program.json dosyalarını repo köküne yükle ve commit et.
-3. Settings > Pages > Build and deployment > Deploy from a branch > main / (root) > Save.
-4. Pages ekranında yayın adresi göründüğünde Safari/Chrome ile aç.
-5. iPhone: Safari > Paylaş > Ana Ekrana Ekle (varsa Web Uygulaması Olarak Aç açık olsun).
-   Android: Chrome > Menü > Uygulamayı yükle / Ana ekrana ekle.
+Başlangıç günü serbest: İlk takvim haftasında başlangıçtan önce kalan planlı seanslar programın sonuna taşınır. Toplam seans sayısı değişmez. Telafi seansları özgün program haftasına bağlıdır (set/tekrar hedefi ve kayıt kimliği korunur). Eski kayıtlar takvim yeniden tarihlediğinde aynı seans kimliğine bağlı kalır; geçmiş gerçek kayıt tarihi değişmez. Başlangıcı değiştirmeden önce yedek önerilir.
 
-GÜNCELLEME: Ayarlar > Programı düzenle. Aynı programı güncellemek geçmiş kayıtları tutar; yeni program olarak başlatmak önceki programı arşivler. Program JSON ile başka cihazlara aktarılabilir. program.json başlangıç verisinin dışa aktarılmış kopyasıdır; dosyayı repo üzerinde tek başına değiştirmek uygulamadaki mevcut verileri güncellemez. Merkezi eşitleme bu sürümde yoktur.
+Mini takvim güncel haftayla açılır, sağa/sola kaydır veya okları kullan; karta dokununca Takvim açılır. Takvimde renkli hücreler antrenman sayfasına gider. Gelişim bölümünde elle tamamlama yapılabilir. Yeşil marka, coral A, lavanta B, aqua mobilite.
 
-YEDEK: Ayarlar > Yedeği indir. Yerel tarayıcı verileri silinirse kayıtlar kaybolabilir. Yedek yükle mevcut yerel verilerin yerine geçer. YouTube internet gerektirir. Uygulama ilk başarılı HTTPS açılışından sonra çevrimdışı açılabilir. Telefon ekranı kapalıyken sayacın ses/bildirim vermesi garanti değildir.
+Uygulama verileri cihazda tutulur, merkezi senkronizasyon yoktur. YouTube videoları için internet gerekir. Bu sürüm aynı eski veri anahtarını kullanır. Gerçek telefon ve GitHub yayınlama doğrulamasını cihazda yap.
 
-Program ve videolar V5 PDF ile aynı. Varsayılan başlangıç sonraki pazartesi (bugün pazartesiyse bugün). Ayarlardan değiştirilebilir. 30 dk dolduğunda oturum kaydedilir; son soğuma bölümüne otomatik geçilir. Kısa/eksik seanslar ayrıca işaretlenir. Set süreleri/tekrar hedefleri progresyon tablosuna göre değişir; yükleri kendi kapasitenle seç.
+V1.3: Ana ekran karşılama alanı yenilendi. SVG ikonlar (dambıl, şimşek, kalp) birbirine dönüşür; coral, lavanta ve aqua renkleri kullanılır. Hareket azaltma ayarı etkinse statik ikon gösterilir. Program ve kayıt sistemi değişmedi.
 
-V1.1 güncellemesi: Aynı yayın adresinde dosyaları değiştirirsen mevcut yerel veriler korunur. Uygulama adı değişse de eski yedek formatı uyumluluk için korunmuştur. Yeni ana ekran ikonu cihazın önbelleğine bağlı olarak yeniden ekleme gerektirebilir.
+V1.4: İlk açılışta kullanıcı adı zorunlu; boy/kilo isteğe bağlı. Profil ve ölçüm geçmişi yerel kayıtta ve yedekte tutulur. Önceki kayıtlar korunur. GitHub güncellemesinde index.html ve sw.js değişir.
+
+V1.5: İlk giriş, kullanıcı adı ve avatar, hareketli spor piktogramları. Ölçümler Gelişim sekmesinde. Önceki veriler korunur.
+
+V1.6: Onaylanan 9 saniyelik ikon animasyonu giriş ve ana ekrana eklendi. Ayarlarda kurulum kartı kaldırıldı; alt kısma Created by nanaki with love imzası eklendi. Güncelleme için index.html ve sw.js dosyalarını değiştir.
+
+V1.7: Avatar seçimi kaldırıldı. İsteğe bağlı fotoğraf cihazda 256×256 JPEG olarak saklanır, profil yedeğine dahildir. Eski avatar seçimi baş harfe döner. Profilde tüm programların kayıtlı seansları, ilk kayıt tarihinden beri geçen günler, aktif günler, süre, güncel program hedefi ve son 8 haftanın aktivitesi gösterilir. Elle işaretlenen ve kısa seanslar toplamda sayılır. Ölçümler yalnızca Gelişim sekmesinde kalır. Üst logo ana ekrana döner. Güncelleme için index.html ve sw.js dosyalarını değiştir.

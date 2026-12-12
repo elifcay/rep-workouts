@@ -173,7 +173,7 @@
     {
       "id": "A",
       "name": "Full Body A",
-      "color": "green",
+      "color": "coral",
       "kind": "strength",
       "items": [
         "squat",
