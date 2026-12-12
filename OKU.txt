@@ -1,3 +1,9 @@
+REP. V1.7.2 — Vücut ölçüleri kartındaki İSTEĞE BAĞLI etiketi kaldırıldı. Ölçümler zorunlu değildir.
+
+REP. V1.7.1 — Ölçüm girişi düzeltmesi
+Boy/kilo kartlarına dokunarak ilgili giriş alanını açabilirsiniz. Virgül ve nokta ile ondalık değer girişi desteklenir.
+Güncelleme: önce mevcut verileri yedekleyin; GitHub üzerinde index.html ve sw.js dosyalarını değiştirin.
+
 REP. V1.3 — güncelleme
 
 GitHub Pages: Bu ZIP içindeki dosyaları mevcut repository ana dizinine yükle (eskilerinin üzerine). Aynı URL ve aynı cihazda mevcut yerel kayıt anahtarı korunur. Önce Ayarlar > Yedeği indir ile kayıtlarını yedekle. Uygulamayı kapatıp internet varken yeniden aç; gerekirse ikinci kez aç. iOS mevcut ana ekran ikonunu önbellekte tutabilir. İkon değişmezse yedeği aldıktan sonra yeni sürümü doğrula ve gerekirse ana ekran kısayolunu yeniden ekle; verileri geri yüklemek gerekebilir.
@@ -17,3 +23,5 @@ V1.5: İlk giriş, kullanıcı adı ve avatar, hareketli spor piktogramları. Ö
 V1.6: Onaylanan 9 saniyelik ikon animasyonu giriş ve ana ekrana eklendi. Ayarlarda kurulum kartı kaldırıldı; alt kısma Created by nanaki with love imzası eklendi. Güncelleme için index.html ve sw.js dosyalarını değiştir.
 
 V1.7: Avatar seçimi kaldırıldı. İsteğe bağlı fotoğraf cihazda 256×256 JPEG olarak saklanır, profil yedeğine dahildir. Eski avatar seçimi baş harfe döner. Profilde tüm programların kayıtlı seansları, ilk kayıt tarihinden beri geçen günler, aktif günler, süre, güncel program hedefi ve son 8 haftanın aktivitesi gösterilir. Elle işaretlenen ve kısa seanslar toplamda sayılır. Ölçümler yalnızca Gelişim sekmesinde kalır. Üst logo ana ekrana döner. Güncelleme için index.html ve sw.js dosyalarını değiştir.
+
+V1.7.3: Created by nanaki with love imzası tüm ekranların altında ortak olarak gösterilir. Güncelleme için index.html ve sw.js dosyalarını değiştir.
