@@ -1,0 +1,290 @@
+{
+  "name": "8 haftalık başlangıç",
+  "weeks": 8,
+  "warm": {
+    "name": "Isınma",
+    "seconds": 300,
+    "video": "https://www.youtube.com/watch?v=DRrDyFQniIg"
+  },
+  "cool": {
+    "name": "Soğuma",
+    "seconds": 300,
+    "video": "https://www.youtube.com/watch?v=NUIMZ4IcBy8&t=20s"
+  },
+  "exercises": {
+    "squat": {
+      "id": "squat",
+      "name": "Goblet Squat",
+      "kg": "4 kg / tek",
+      "note": "Topuklar yerde; rahat derinlik.",
+      "video": "https://www.youtube.com/watch?v=gm4ln6PO4rc",
+      "kind": "reps",
+      "seconds": 0,
+      "sets": 2,
+      "reps": 8,
+      "rest": 60
+    },
+    "press": {
+      "id": "press",
+      "name": "Dumbbell Floor Press",
+      "kg": "2–4 kg / el",
+      "note": "Üst kollar zemine hafifçe değsin.",
+      "video": "https://www.youtube.com/watch?v=Bx4QPVH-J1g",
+      "kind": "reps",
+      "seconds": 0,
+      "sets": 2,
+      "reps": 8,
+      "rest": 60
+    },
+    "row": {
+      "id": "row",
+      "name": "Dumbbell Bent Over Row",
+      "kg": "2–4 kg / el",
+      "note": "Kalçadan eğil; beli yuvarlama.",
+      "video": "https://www.youtube.com/watch?v=c-gt-zzoa_A",
+      "kind": "reps",
+      "seconds": 0,
+      "sets": 2,
+      "reps": 8,
+      "rest": 60
+    },
+    "shoulder": {
+      "id": "shoulder",
+      "name": "Standing Dumbbell Shoulder Press",
+      "kg": "2 kg / el",
+      "note": "Karnı sık; beli geriye bükme.",
+      "video": "https://www.youtube.com/watch?v=k1Gi-EG_j7o",
+      "kind": "reps",
+      "seconds": 0,
+      "sets": 2,
+      "reps": 8,
+      "rest": 60
+    },
+    "plank": {
+      "id": "plank",
+      "name": "Plank",
+      "kg": "Vücut ağırlığı",
+      "note": "Ön kol plank; bel çökmesin, gerekirse dizler yerde.",
+      "video": "https://www.youtube.com/shorts/5gU3pyrkv-E",
+      "kind": "timed",
+      "seconds": 15,
+      "sets": 2,
+      "reps": 8,
+      "rest": 60
+    },
+    "rdl": {
+      "id": "rdl",
+      "name": "Dumbbell Romanian Deadlift",
+      "kg": "2–4 kg / el",
+      "note": "Dizler hafif bükülü; kalça geriye.",
+      "video": "https://www.youtube.com/shorts/hu3jRvTc_po",
+      "kind": "reps",
+      "seconds": 0,
+      "sets": 2,
+      "reps": 8,
+      "rest": 60
+    },
+    "hang": {
+      "id": "hang",
+      "name": "Assisted Dead Hang",
+      "kg": "Ayaklar yerde",
+      "note": "Ayaklarınla yükü kontrol et. Bara ayakların yerdeyken ulaşamıyorsan atla; zıplama veya sandalye kullanma.",
+      "video": "https://www.youtube.com/shorts/XPcT3capkyk",
+      "kind": "timed",
+      "seconds": 10,
+      "sets": 2,
+      "reps": 8,
+      "rest": 60
+    },
+    "walk": {
+      "id": "walk",
+      "name": "Yerinde tempolu yürüyüş",
+      "kg": "",
+      "note": "Dizleri rahat yükseklikte kaldır. Konuşabilecek tempoda kal.",
+      "video": "https://www.youtube.com/watch?v=5OeMNRcjQQU",
+      "kind": "timed",
+      "seconds": 120,
+      "sets": 1,
+      "reps": 8,
+      "rest": 0
+    },
+    "jack": {
+      "id": "jack",
+      "name": "Step Jack",
+      "kg": "",
+      "note": "Zıplamadan sağa-sola adım.",
+      "video": "https://www.youtube.com/watch?v=88By_8Rd7mM",
+      "kind": "timed",
+      "seconds": 30,
+      "sets": 1,
+      "reps": 8,
+      "rest": 0
+    },
+    "bird": {
+      "id": "bird",
+      "name": "Bird Dog",
+      "kg": "",
+      "note": "Karşı kol ve bacak; kalça sabit.",
+      "video": "https://www.youtube.com/watch?v=ZdAHe9_HeEw",
+      "kind": "timed",
+      "seconds": 40,
+      "sets": 2,
+      "reps": 8,
+      "rest": 20
+    },
+    "bug": {
+      "id": "bug",
+      "name": "Dead Bug · Heel Tap",
+      "kg": "",
+      "note": "Sırt yerde; topukları sırayla indir.",
+      "video": "https://www.youtube.com/watch?v=pFyZmJJJ1Mg",
+      "kind": "timed",
+      "seconds": 40,
+      "sets": 2,
+      "reps": 8,
+      "rest": 20
+    },
+    "cat": {
+      "id": "cat",
+      "name": "Cat–Cow",
+      "kg": "",
+      "note": "Omurgayı yavaşça yuvarla ve aç.",
+      "video": "https://www.youtube.com/watch?v=1Y0YjXS9sKI",
+      "kind": "timed",
+      "seconds": 40,
+      "sets": 3,
+      "reps": 8,
+      "rest": 20
+    },
+    "book": {
+      "id": "book",
+      "name": "Open Book",
+      "kg": "",
+      "note": "Yan yat; göğsü aç, dizler sabit. 20 sn sağ, 20 sn sol.",
+      "video": "https://www.youtube.com/watch?v=hhvHpsxKjXw&t=227s",
+      "kind": "timed",
+      "seconds": 40,
+      "sets": 3,
+      "reps": 8,
+      "rest": 20
+    }
+  },
+  "routines": [
+    {
+      "id": "A",
+      "name": "Full Body A",
+      "color": "green",
+      "kind": "strength",
+      "items": [
+        "squat",
+        "press",
+        "row",
+        "shoulder",
+        "plank"
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Full Body B",
+      "color": "purple",
+      "kind": "strength",
+      "items": [
+        "rdl",
+        "press",
+        "row",
+        "hang",
+        "plank"
+      ]
+    },
+    {
+      "id": "M",
+      "name": "Kondisyon & mobilite",
+      "color": "blue",
+      "kind": "mobility",
+      "items": [
+        "walk",
+        "jack",
+        "walk",
+        "jack",
+        "walk",
+        "jack",
+        "walk",
+        "jack",
+        "bird",
+        "bug",
+        "cat",
+        "book"
+      ]
+    }
+  ],
+  "schedule": [
+    [
+      "A",
+      "",
+      "B",
+      "",
+      "A",
+      "M",
+      ""
+    ],
+    [
+      "B",
+      "",
+      "A",
+      "",
+      "B",
+      "M",
+      ""
+    ]
+  ],
+  "progress": [
+    {
+      "reps": 8,
+      "plank": 15,
+      "hang": 10,
+      "effort": 4
+    },
+    {
+      "reps": 10,
+      "plank": 20,
+      "hang": 15,
+      "effort": 4
+    },
+    {
+      "reps": 12,
+      "plank": 25,
+      "hang": 20,
+      "effort": 5
+    },
+    {
+      "reps": 12,
+      "plank": 30,
+      "hang": 20,
+      "effort": 5
+    },
+    {
+      "reps": 8,
+      "plank": 30,
+      "hang": 25,
+      "effort": 5
+    },
+    {
+      "reps": 10,
+      "plank": 35,
+      "hang": 25,
+      "effort": 6
+    },
+    {
+      "reps": 12,
+      "plank": 40,
+      "hang": 30,
+      "effort": 6
+    },
+    {
+      "reps": 12,
+      "plank": 45,
+      "hang": 35,
+      "effort": 6
+    }
+  ]
+}

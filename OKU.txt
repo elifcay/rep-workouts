@@ -1,0 +1,19 @@
+REP. — V1.1
+
+ÖNİZLEME: index.html dosyasını bilgisayarda tarayıcıyla aç. Telefonun dosya önizleyicisinde JavaScript ve yerel kayıt desteği değişebilir. Asıl kullanım için HTTPS yayını önerilir.
+
+YAYINLAMA (GitHub Pages):
+1. ZIP'i çıkar. GitHub'da yeni, public bir repository oluştur (örn. evde30).
+2. Bu klasörün içindeki index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png ve program.json dosyalarını repo köküne yükle ve commit et.
+3. Settings > Pages > Build and deployment > Deploy from a branch > main / (root) > Save.
+4. Pages ekranında yayın adresi göründüğünde Safari/Chrome ile aç.
+5. iPhone: Safari > Paylaş > Ana Ekrana Ekle (varsa Web Uygulaması Olarak Aç açık olsun).
+   Android: Chrome > Menü > Uygulamayı yükle / Ana ekrana ekle.
+
+GÜNCELLEME: Ayarlar > Programı düzenle. Aynı programı güncellemek geçmiş kayıtları tutar; yeni program olarak başlatmak önceki programı arşivler. Program JSON ile başka cihazlara aktarılabilir. program.json başlangıç verisinin dışa aktarılmış kopyasıdır; dosyayı repo üzerinde tek başına değiştirmek uygulamadaki mevcut verileri güncellemez. Merkezi eşitleme bu sürümde yoktur.
+
+YEDEK: Ayarlar > Yedeği indir. Yerel tarayıcı verileri silinirse kayıtlar kaybolabilir. Yedek yükle mevcut yerel verilerin yerine geçer. YouTube internet gerektirir. Uygulama ilk başarılı HTTPS açılışından sonra çevrimdışı açılabilir. Telefon ekranı kapalıyken sayacın ses/bildirim vermesi garanti değildir.
+
+Program ve videolar V5 PDF ile aynı. Varsayılan başlangıç sonraki pazartesi (bugün pazartesiyse bugün). Ayarlardan değiştirilebilir. 30 dk dolduğunda oturum kaydedilir; son soğuma bölümüne otomatik geçilir. Kısa/eksik seanslar ayrıca işaretlenir. Set süreleri/tekrar hedefleri progresyon tablosuna göre değişir; yükleri kendi kapasitenle seç.
+
+V1.1 güncellemesi: Aynı yayın adresinde dosyaları değiştirirsen mevcut yerel veriler korunur. Uygulama adı değişse de eski yedek formatı uyumluluk için korunmuştur. Yeni ana ekran ikonu cihazın önbelleğine bağlı olarak yeniden ekleme gerektirebilir.

@@ -1,0 +1,351 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#101512"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png"><title>REP.</title><style>
+:root{color-scheme:dark;--bg:#101512;--panel:#1a211d;--line:#303d34;--text:#f1f6f0;--muted:#a6b7ac;--green:#b5f37b;--purple:#c5b1ff;--blue:#8eddd7}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,sans-serif}button,input,select,textarea{font:inherit}button,a,input,select,textarea{-webkit-tap-highlight-color:transparent}button{cursor:pointer;color:inherit;background:#263129;border:1px solid var(--line);border-radius:13px;padding:11px 15px;font-weight:650}button:focus-visible,a:focus-visible{outline:2px solid var(--green);outline-offset:3px}button.primary{background:var(--green);color:#102012;border:0}button.secondary{background:transparent}button:disabled{opacity:.45}a{color:var(--green)}.wrap{max-width:620px;margin:auto;padding:calc(18px + env(safe-area-inset-top)) 18px calc(100px + env(safe-area-inset-bottom))}header{display:flex;align-items:center;justify-content:space-between;margin-bottom:26px}.brand{font-weight:850;letter-spacing:-.04em;font-size:21px;display:flex;align-items:center;gap:10px}.logo{background:var(--green);color:#152117;border-radius:13px;width:42px;height:42px;display:grid;place-items:center;font-size:23px;font-weight:900}.tag,.eyebrow{font-size:11px;letter-spacing:.13em;text-transform:uppercase;font-weight:750;color:var(--muted)}h1{font-size:clamp(29px,8vw,42px);letter-spacing:-.055em;line-height:1.09;margin:9px 0 12px}h2{font-size:21px;letter-spacing:-.025em;margin:26px 0 12px}h3{margin:0 0 5px;font-size:17px;line-height:1.3}p{margin:8px 0}.muted,small{color:var(--muted)}small{font-size:12px}.card{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:17px;margin:10px 0}.hero{background:radial-gradient(ellipse at 95% 0%,#33482a 0%,#1b2920 45%,#19221b 85%);padding:22px;border-color:#42573a}.row{display:flex;align-items:center;justify-content:space-between;gap:10px}.stack{display:grid;gap:9px}.buttons{display:flex;gap:8px;flex-wrap:wrap}.full{width:100%;margin-top:12px}.pill{display:inline-flex;align-items:center;padding:4px 9px;border-radius:40px;background:#29372e;color:var(--green);font-size:12px;font-weight:750}.purple{color:var(--purple)}.blue{color:var(--blue)}.green{color:var(--green)}.bar{height:9px;background:#323d35;border-radius:8px;overflow:hidden;margin:12px 0}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--green),var(--blue));border-radius:8px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:15px}.stat{border:1px solid var(--line);background:#18201a;border-radius:15px;padding:11px}.stat b{font-size:24px;display:block;letter-spacing:-.05em}.stat small{font-size:11px}.nav{position:fixed;bottom:0;left:0;right:0;background:#151c17f5;backdrop-filter:blur(18px);border-top:1px solid var(--line);padding:8px 8px calc(8px + env(safe-area-inset-bottom));z-index:10}.navin{max-width:620px;margin:auto;display:grid;grid-template-columns:repeat(5,1fr);gap:2px}.nav button{border:0;background:none;padding:7px 2px;color:var(--muted);font-size:10px;display:grid;gap:3px;justify-items:center}.nav button span{font-size:21px;line-height:1.2}.nav button.on{color:var(--green);background:#263629;border-radius:12px}.exercise{border-left:3px solid var(--green)}.exercise.purpleborder{border-left-color:var(--purple)}.exercise.blueborder{border-left-color:var(--blue)}.video{display:inline-grid;place-items:center;min-width:45px;height:43px;border-radius:12px;background:#2c3b2d;text-decoration:none;font-size:19px;flex-shrink:0}.sub{font-size:13px;color:var(--muted)}.weekgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}.weekgrid button{padding:10px 4px;font-size:13px}.selected{border-color:var(--green)!important;color:var(--green)}.day{display:grid;grid-template-columns:1fr 1.5fr auto;align-items:center;gap:8px;border-bottom:1px solid var(--line);padding:11px 0}.day:last-child{border:0}.day button{padding:8px;font-size:12px}.day .done{color:var(--green)}.clock{font-size:clamp(40px,12vw,64px);font-variant-numeric:tabular-nums;font-weight:850;line-height:1.1;letter-spacing:-.065em}.sessiontop{display:flex;justify-content:space-between;gap:10px;align-items:center}.notice{background:#2e2b22;border:1px solid #534a30;color:#f1d8a0;padding:12px;border-radius:13px;font-size:13px;margin:12px 0}.fields{display:grid;grid-template-columns:1fr 1fr;gap:9px}label{display:block;font-size:12px;color:var(--muted);margin:7px 0}input,select,textarea{display:block;width:100%;background:#101812;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:10px;margin-top:4px;min-width:0}textarea{min-height:90px}table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:9px 4px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--muted);font-weight:550}.track{display:grid;grid-template-columns:42px repeat(7,1fr);gap:4px;align-items:center;font-size:11px}.track button{min-height:36px;padding:3px;font-size:12px}.track button.checked{background:var(--green);color:#132018;border-color:var(--green)}.track .blank{opacity:.3}.chart{display:flex;align-items:flex-end;height:100px;gap:7px;padding:10px 0}.chart>div{flex:1;display:grid;align-content:end;justify-items:center;height:100%;gap:3px}.chart i{width:80%;border-radius:5px 5px 2px 2px;background:var(--green);min-height:3px}.chart small{font-size:10px}.danger{color:#ffb9b9}.toast{position:fixed;bottom:calc(82px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);background:#d5f8bb;color:#142017;padding:10px 16px;border-radius:12px;z-index:20;max-width:90%;box-shadow:0 8px 30px #0008;font-size:13px}.hidden{display:none!important}details summary{cursor:pointer;font-weight:700;padding:7px 0}hr{border:0;border-top:1px solid var(--line);margin:15px 0}.editor textarea{font-family:ui-monospace,monospace;font-size:12px}.linkrow{display:flex;align-items:center;gap:10px}.linkrow>div{flex:1} .tiny{font-size:11px}.warning{color:#f1d8a0} @media(max-width:360px){.wrap{padding-left:12px;padding-right:12px}.card{padding:12px}.stats{gap:4px}.day{grid-template-columns:1fr 1.3fr auto}}
+
+header{margin-bottom:16px}.brand{font-size:25px;letter-spacing:-.06em;gap:9px}.logo{display:flex;align-items:center;justify-content:center;gap:0;width:36px;height:36px;border-radius:11px;font-size:21px;letter-spacing:-.09em}.logo span{color:#426b33}.mini-calendar{padding:14px 12px 11px;margin:0 0 14px;border-radius:19px}.calendar-head{padding:0 4px 10px}.calendar-head b{font-size:14px}.calendar-head small{font-size:11px}.mini-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}.mini-day{min-width:0;display:grid;justify-items:center;align-content:center;gap:5px;border:1px solid transparent;background:none;border-radius:13px;padding:8px 0 7px;font-weight:650;line-height:1.1}.mini-day:disabled{opacity:1;cursor:default}.mini-day .weekday{font-size:10px;color:var(--muted);font-weight:600}.mini-day .date{font-size:17px;font-variant-numeric:tabular-nums}.mini-day.today{border-color:#667c5a;background:#29362a}.mini-day.today .date{color:var(--green)}.mini-day .dot{width:8px;height:8px;border-radius:50%;background:currentColor;display:grid;place-items:center}.mini-day .dot.rest{background:#465149;width:5px;height:5px;margin:1.5px}.mini-day .dot.checked{width:12px;height:12px;font-size:9px;color:#132018;background:var(--green);margin:-2px}.calendar-legend{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 12px;margin-top:11px;color:var(--muted);font-size:10px}.calendar-legend span{display:inline-flex;align-items:center;gap:4px}.legend-dot{width:7px;height:7px;border-radius:50%;background:currentColor}.hero.home-hero{padding:18px 19px;margin-top:0}.home-hero h1{font-size:clamp(26px,7vw,35px);margin:10px 0 5px}.home-hero p{font-size:13px}.home-hero .primary{min-height:48px}.home-stats{margin-top:12px}.home-progress{padding:14px 16px}.home-progress .bar{margin:9px 0}.home-progress small{font-size:11px}.home-programs{margin-top:20px}.home-programs+button{margin-top:0}
+</style></head><body><main class="wrap"><header><div class="brand"><div class="logo">R<span>.</span></div> REP.</div></header><div id="app"></div></main><nav class="nav"><div class="navin" id="nav"></div></nav><div id="toast" class="toast hidden" role="status"></div><script id="default-program" type="application/json">{
+  "name": "8 haftalık başlangıç",
+  "weeks": 8,
+  "warm": {
+    "name": "Isınma",
+    "seconds": 300,
+    "video": "https://www.youtube.com/watch?v=DRrDyFQniIg"
+  },
+  "cool": {
+    "name": "Soğuma",
+    "seconds": 300,
+    "video": "https://www.youtube.com/watch?v=NUIMZ4IcBy8&t=20s"
+  },
+  "exercises": {
+    "squat": {
+      "id": "squat",
+      "name": "Goblet Squat",
+      "kg": "4 kg / tek",
+      "note": "Topuklar yerde; rahat derinlik.",
+      "video": "https://www.youtube.com/watch?v=gm4ln6PO4rc",
+      "kind": "reps",
+      "seconds": 0,
+      "sets": 2,
+      "reps": 8,
+      "rest": 60
+    },
+    "press": {
+      "id": "press",
+      "name": "Dumbbell Floor Press",
+      "kg": "2–4 kg / el",
+      "note": "Üst kollar zemine hafifçe değsin.",
+      "video": "https://www.youtube.com/watch?v=Bx4QPVH-J1g",
+      "kind": "reps",
+      "seconds": 0,
+      "sets": 2,
+      "reps": 8,
+      "rest": 60
+    },
+    "row": {
+      "id": "row",
+      "name": "Dumbbell Bent Over Row",
+      "kg": "2–4 kg / el",
+      "note": "Kalçadan eğil; beli yuvarlama.",
+      "video": "https://www.youtube.com/watch?v=c-gt-zzoa_A",
+      "kind": "reps",
+      "seconds": 0,
+      "sets": 2,
+      "reps": 8,
+      "rest": 60
+    },
+    "shoulder": {
+      "id": "shoulder",
+      "name": "Standing Dumbbell Shoulder Press",
+      "kg": "2 kg / el",
+      "note": "Karnı sık; beli geriye bükme.",
+      "video": "https://www.youtube.com/watch?v=k1Gi-EG_j7o",
+      "kind": "reps",
+      "seconds": 0,
+      "sets": 2,
+      "reps": 8,
+      "rest": 60
+    },
+    "plank": {
+      "id": "plank",
+      "name": "Plank",
+      "kg": "Vücut ağırlığı",
+      "note": "Ön kol plank; bel çökmesin, gerekirse dizler yerde.",
+      "video": "https://www.youtube.com/shorts/5gU3pyrkv-E",
+      "kind": "timed",
+      "seconds": 15,
+      "sets": 2,
+      "reps": 8,
+      "rest": 60
+    },
+    "rdl": {
+      "id": "rdl",
+      "name": "Dumbbell Romanian Deadlift",
+      "kg": "2–4 kg / el",
+      "note": "Dizler hafif bükülü; kalça geriye.",
+      "video": "https://www.youtube.com/shorts/hu3jRvTc_po",
+      "kind": "reps",
+      "seconds": 0,
+      "sets": 2,
+      "reps": 8,
+      "rest": 60
+    },
+    "hang": {
+      "id": "hang",
+      "name": "Assisted Dead Hang",
+      "kg": "Ayaklar yerde",
+      "note": "Ayaklarınla yükü kontrol et. Bara ayakların yerdeyken ulaşamıyorsan atla; zıplama veya sandalye kullanma.",
+      "video": "https://www.youtube.com/shorts/XPcT3capkyk",
+      "kind": "timed",
+      "seconds": 10,
+      "sets": 2,
+      "reps": 8,
+      "rest": 60
+    },
+    "walk": {
+      "id": "walk",
+      "name": "Yerinde tempolu yürüyüş",
+      "kg": "",
+      "note": "Dizleri rahat yükseklikte kaldır. Konuşabilecek tempoda kal.",
+      "video": "https://www.youtube.com/watch?v=5OeMNRcjQQU",
+      "kind": "timed",
+      "seconds": 120,
+      "sets": 1,
+      "reps": 8,
+      "rest": 0
+    },
+    "jack": {
+      "id": "jack",
+      "name": "Step Jack",
+      "kg": "",
+      "note": "Zıplamadan sağa-sola adım.",
+      "video": "https://www.youtube.com/watch?v=88By_8Rd7mM",
+      "kind": "timed",
+      "seconds": 30,
+      "sets": 1,
+      "reps": 8,
+      "rest": 0
+    },
+    "bird": {
+      "id": "bird",
+      "name": "Bird Dog",
+      "kg": "",
+      "note": "Karşı kol ve bacak; kalça sabit.",
+      "video": "https://www.youtube.com/watch?v=ZdAHe9_HeEw",
+      "kind": "timed",
+      "seconds": 40,
+      "sets": 2,
+      "reps": 8,
+      "rest": 20
+    },
+    "bug": {
+      "id": "bug",
+      "name": "Dead Bug · Heel Tap",
+      "kg": "",
+      "note": "Sırt yerde; topukları sırayla indir.",
+      "video": "https://www.youtube.com/watch?v=pFyZmJJJ1Mg",
+      "kind": "timed",
+      "seconds": 40,
+      "sets": 2,
+      "reps": 8,
+      "rest": 20
+    },
+    "cat": {
+      "id": "cat",
+      "name": "Cat–Cow",
+      "kg": "",
+      "note": "Omurgayı yavaşça yuvarla ve aç.",
+      "video": "https://www.youtube.com/watch?v=1Y0YjXS9sKI",
+      "kind": "timed",
+      "seconds": 40,
+      "sets": 3,
+      "reps": 8,
+      "rest": 20
+    },
+    "book": {
+      "id": "book",
+      "name": "Open Book",
+      "kg": "",
+      "note": "Yan yat; göğsü aç, dizler sabit. 20 sn sağ, 20 sn sol.",
+      "video": "https://www.youtube.com/watch?v=hhvHpsxKjXw&t=227s",
+      "kind": "timed",
+      "seconds": 40,
+      "sets": 3,
+      "reps": 8,
+      "rest": 20
+    }
+  },
+  "routines": [
+    {
+      "id": "A",
+      "name": "Full Body A",
+      "color": "green",
+      "kind": "strength",
+      "items": [
+        "squat",
+        "press",
+        "row",
+        "shoulder",
+        "plank"
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Full Body B",
+      "color": "purple",
+      "kind": "strength",
+      "items": [
+        "rdl",
+        "press",
+        "row",
+        "hang",
+        "plank"
+      ]
+    },
+    {
+      "id": "M",
+      "name": "Kondisyon & mobilite",
+      "color": "blue",
+      "kind": "mobility",
+      "items": [
+        "walk",
+        "jack",
+        "walk",
+        "jack",
+        "walk",
+        "jack",
+        "walk",
+        "jack",
+        "bird",
+        "bug",
+        "cat",
+        "book"
+      ]
+    }
+  ],
+  "schedule": [
+    [
+      "A",
+      "",
+      "B",
+      "",
+      "A",
+      "M",
+      ""
+    ],
+    [
+      "B",
+      "",
+      "A",
+      "",
+      "B",
+      "M",
+      ""
+    ]
+  ],
+  "progress": [
+    {
+      "reps": 8,
+      "plank": 15,
+      "hang": 10,
+      "effort": 4
+    },
+    {
+      "reps": 10,
+      "plank": 20,
+      "hang": 15,
+      "effort": 4
+    },
+    {
+      "reps": 12,
+      "plank": 25,
+      "hang": 20,
+      "effort": 5
+    },
+    {
+      "reps": 12,
+      "plank": 30,
+      "hang": 20,
+      "effort": 5
+    },
+    {
+      "reps": 8,
+      "plank": 30,
+      "hang": 25,
+      "effort": 5
+    },
+    {
+      "reps": 10,
+      "plank": 35,
+      "hang": 25,
+      "effort": 6
+    },
+    {
+      "reps": 12,
+      "plank": 40,
+      "hang": 30,
+      "effort": 6
+    },
+    {
+      "reps": 12,
+      "plank": 45,
+      "hang": 35,
+      "effort": 6
+    }
+  ]
+}</script><script>
+'use strict';
+const DEFAULT=JSON.parse(document.querySelector('#default-program').textContent), KEY='evde30.v1';
+const clone=x=>JSON.parse(JSON.stringify(x)), $=s=>document.querySelector(s), esc=x=>String(x??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m])), uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+const daynames=['Pazartesi','Salı','Çarşamba','Perşembe','Cuma','Cumartesi','Pazar'], shortdays=['Pzt','Sal','Çrş','Prş','Cum','Cmt','Paz'];
+function iso(d){return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')}
+function monday(){let d=new Date();let day=(d.getDay()+6)%7;d.setDate(d.getDate()+((7-day)%7));return iso(d)}
+function fresh(){return {program:clone(DEFAULT),programId:uid(),start:monday(),logs:[],archive:[],measure:{},session:null}}
+let S;let storageOK=true;try{S=JSON.parse(localStorage.getItem(KEY))||fresh()}catch{S=fresh();storageOK=false}
+let tab='home',week=1,selected='A',slot=null,editing=null;
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch{storageOK=false;toast('Kayıt yapılamadı. Verilerini dışa aktar.')}}
+function toast(s){let t=$('#toast');t.textContent=s;t.classList.remove('hidden');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.add('hidden'),3500)}
+function dateAt(w,d){let a=new Date(S.start+'T12:00:00');a.setDate(a.getDate()+(w-1)*7+d);return a}
+function nowSlot(){let now=new Date();let n=Math.round((Date.UTC(now.getFullYear(),now.getMonth(),now.getDate())-Date.UTC(...S.start.split('-').map((v,i)=>+v-(i===1?1:0))))/86400000);return {w:Math.floor(n/7)+1,d:(n%7+7)%7,n}}
+function routine(id){return S.program.routines.find(r=>r.id===id)}
+function schedule(w){return S.program.schedule[(w-1)%S.program.schedule.length]||[]}
+function planned(){let a=[];for(let w=1;w<=S.program.weeks;w++)schedule(w).forEach((id,d)=>{if(id)a.push({w,d,id})});return a}
+function logFor(w,d){return S.logs.find(l=>l.pid===S.programId&&l.w===w&&l.d===d)}
+function completed(){return planned().filter(x=>logFor(x.w,x.d)).length}
+function prog(w){return S.program.progress[Math.min(w-1,S.program.progress.length-1)]||{reps:8,plank:15,hang:10,effort:4}}
+function target(e,w){let p=prog(w);return e.kind==='reps'? (e.reps===8?p.reps:e.reps):e.id==='plank'?p.plank:e.id==='hang'?p.hang:e.seconds}
+function fmt(n){n=Math.max(0,Math.ceil(n));return String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0')}
+function color(r){return ['green','purple','blue'].includes(r?.color)?r.color:'green'}
+function link(url,label='Videoyu aç'){return `<a class="video" href="${esc(url)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(label)}" title="${esc(label)}">▷</a>`}
+function heading(k,h,p=''){return `<div class="eyebrow">${esc(k)}</div><h1>${esc(h)}</h1>${p?`<p class="muted">${esc(p)}</p>`:''}`}
+function action(name,args=''){return `data-act="${name}" ${args}`}
+function go(t){tab=t;if(t==='workout'&&S.session)selected=S.session.rid;render();window.scrollTo(0,0)}
+const navs=[['home','⌂','Ana ekran'],['workout','◉','Antrenman'],['schedule','▦','Takvim'],['progress','▥','Gelişim'],['settings','⚙','Ayarlar']];
+function render(){ $('#nav').innerHTML=navs.map(([t,i,n])=>`<button ${action('nav',`data-tab="${t}"`)} class="${tab===t?'on':''}"><span>${i}</span>${n}</button>`).join('');$('#app').innerHTML=({home,workout,scheduleView,progressView,settings})[tab==='schedule'?'scheduleView':tab==='progress'?'progressView':tab]();tick();}
+function miniCalendar(n){let w=Math.max(1,Math.min(S.program.weeks,n.w)), dates=Array.from({length:7},(_,d)=>dateAt(w,d));let df=d=>d.toLocaleDateString('tr-TR',{day:'numeric',month:'short'});return `<section class="card mini-calendar" aria-label="Haftalık antrenman takvimi"><div class="row calendar-head"><b>${w}. hafta</b><small>${df(dates[0])} – ${df(dates[6])}${n.n<0?' · yaklaşan':''}</small></div><div class="mini-days">${dates.map((date,d)=>{let id=schedule(w)[d],r=routine(id),l=logFor(w,d),isToday=iso(date)===iso(new Date());let label=daynames[d]+', '+df(date)+', '+(r?.name||'Dinlenme')+(l?', tamamlandı':'')+(isToday?', bugün':'');return `<button class="mini-day ${isToday?'today':''}" ${r?action('open',`data-id="${esc(id)}" data-w="${w}" data-d="${d}"`):'disabled'} aria-label="${esc(label)}" ${isToday?'aria-current="date"':''}><span class="weekday">${shortdays[d]}</span><span class="date">${date.getDate()}</span><span class="dot ${l?'checked':r?color(r):'rest'}" aria-hidden="true">${l?'✓':''}</span></button>`}).join('')}</div><div class="calendar-legend">${S.program.routines.filter(r=>schedule(w).includes(r.id)).map(r=>`<span><i class="legend-dot ${color(r)}"></i>${esc(r.name)}</span>`).join('')}<span><i class="legend-dot" style="color:#637069"></i>Dinlenme</span></div></section>`}
+function home(){let n=nowSlot(), p=planned(), today=p.find(x=>x.w===n.w&&x.d===n.d), next=p.find(x=>!logFor(x.w,x.d)&&(x.w-1)*7+x.d>=n.n), chosen=today||next, r=chosen&&routine(chosen.id), done=completed(), total=p.length;return miniCalendar(n)+`<div class="card hero home-hero"><div class="row"><span class="pill">${S.session?'SEANS AÇIK':today?(logFor(today.w,today.d)?'BUGÜN · TAMAMLANDI':'BUGÜN'):n.n<0?'İLK ANTRENMAN':n.w>S.program.weeks?'PROGRAM DÖNEMİ BİTTİ':'SIRADAKİ ANTRENMAN'}</span><span class="eyebrow">${chosen?chosen.w+'. HAFTA':''}</span></div><h1 class="${color(r)}">${esc(S.session?.name||r?.name||'Dinlenme')}</h1><p class="muted">${S.session?'Kaldığın yerden devam et.':chosen?`${daynames[chosen.d]} · ${dateAt(chosen.w,chosen.d).toLocaleDateString('tr-TR',{day:'numeric',month:'long'})} · 30 dk${!today&&n.n>=0?' · Bugün dinlenme':''}`:'Takvimden istediğin seansı seçebilirsin.'}</p>${S.session?`<button class="primary full" ${action('resume')}>Antrenmana devam et →</button>`:chosen?`<button class="primary full" ${action(today&&!logFor(chosen.w,chosen.d)?'homestart':'open',`data-id="${esc(chosen.id)}" data-w="${chosen.w}" data-d="${chosen.d}"`)}>${logFor(chosen.w,chosen.d)?'Antrenmanı görüntüle':today?'Antrenmana başla':'Sıradaki antrenmanı aç'} →</button>`:''}</div><div class="stats home-stats"><div class="stat"><b>${done}/${total}</b><small>Tamamlandı</small></div><div class="stat"><b>${Math.round(done/Math.max(1,total)*100)}%</b><small>İlerleme</small></div><div class="stat"><b>30'</b><small>Süre sınırı</small></div></div><div class="card home-progress"><div class="row"><b>Program ilerlemesi</b><small>Hedef ${Math.ceil(total*.85)} seans</small></div><div class="bar"><i style="width:${done/Math.max(1,total)*100}%"></i></div></div><h2 class="home-programs">Programlar</h2>${S.program.routines.map(r=>`<button class="card row full" ${action('open',`data-id="${esc(r.id)}"`)}><span class="${color(r)}">${esc(r.name)}</span><span>→</span></button>`).join('')}<div class="card"><b>10 dakika kuralı</b><p class="sub">Yoğun bir günde 3 dk ısınma, ilk 3 hareketten birer set, 2 dk soğuma. Mobilite gününde 10 dk hafif yürüyüş. Kısa seans olarak kaydet.</p></div>`}
+function weeks(){return `<div class="weekgrid">${Array.from({length:S.program.weeks},(_,i)=>`<button ${action('week',`data-w="${i+1}"`)} class="${week===i+1?'selected':''}">${i+1}. hafta</button>`).join('')}</div>`}
+function scheduleView(){return heading('HAFTALIK PLAN','Takvim',S.program.name)+weeks()+`<div class="card"><div class="row"><h3>${week}. hafta</h3><small>${dateAt(week,0).toLocaleDateString('tr-TR')} – ${dateAt(week,6).toLocaleDateString('tr-TR')}</small></div>${daynames.map((name,d)=>{let id=schedule(week)[d],r=routine(id),l=logFor(week,d);return `<div class="day"><span>${name}<br><small>${dateAt(week,d).toLocaleDateString('tr-TR',{day:'numeric',month:'short'})}</small></span><span class="${color(r)}">${esc(r?.name||'Dinlenme')}${l?`<br><small class="green">✓ ${l.type==='short'?'Kısa':'Tamamlandı'}</small>`:''}</span>${r?`<button ${action('open',`data-id="${esc(id)}" data-w="${week}" data-d="${d}"`)}>Aç ›</button>`:'<span>—</span>'}</div>`}).join('')}</div>`}
+function exerciseCard(e,r,w,mult=1){return `<div class="card exercise ${color(r)}border"><div class="row"><div><h3>${esc(e.name)}</h3><div class="${color(r)}">${mult>1?mult+' tur × ':''}${e.sets} × ${e.kind==='reps'?target(e,w)+' tekrar':fmt(target(e,w))}${e.kg?' · '+esc(e.kg):''}</div></div>${link(e.video,e.name+' videosu')}</div><p class="sub">${esc(e.note)}</p>${e.rest?`<small>Dinlenme: ${e.rest} sn${r.kind==='mobility'?' (son tur dahil)':''}</small>`:''}</div>`}
+function workout(){if(S.session)return active();let r=routine(selected)||S.program.routines[0];if(!r)return heading('PROGRAM','Rutin yok');let seen={};r.items.forEach(id=>seen[id]=(seen[id]||0)+1);let st=slot&&slot.w===week&&schedule(week)[slot.d]===r.id?slot:null;let opts=schedule(week).map((id,d)=>id===r.id?d:null).filter(d=>d!==null);return heading('ANTRENMAN / 30 DK',r.name,`${week}. hafta · ${r.kind==='strength'?'Kuvvet':'Kondisyon ve mobilite'}`)+`<div class="buttons">${S.program.routines.map(x=>`<button class="${x.id===r.id?'selected':''}" ${action('open',`data-id="${esc(x.id)}" data-w="${week}"`)}>${esc(x.name)}</button>`).join('')}</div><label>Hafta<select id="workweek">${Array.from({length:S.program.weeks},(_,i)=>`<option value="${i+1}" ${week===i+1?'selected':''}>${i+1}. hafta</option>`).join('')}</select></label><label>Kaydedilecek gün<select id="workday"><option value="-1">Serbest seans (takvime sayılmaz)</option>${opts.map(d=>`<option value="${d}" ${(st?st.d:opts.find(x=>!logFor(week,x))??opts[0])===d?'selected':''}>${daynames[d]} ${logFor(week,d)?'✓':''}</option>`).join('')}</select></label><button class="primary full" ${action('start')}>Antrenmana başla →</button><div class="card row"><div><h3>${esc(S.program.warm.name)}</h3><small>${S.program.warm.seconds/60} dk · videoyla takip et</small></div>${link(S.program.warm.video,'Isınma videosu')}</div>${r.kind==='mobility'?'<p class="sub">Yürüyüş ve Step Jack dönüşümlü 4 tur; ardından core ve mobilite. Hareket sayaçları sırayla otomatik ilerler.</p>':''}${Object.keys(seen).map(id=>exerciseCard(S.program.exercises[id],r,week,seen[id])).join('')}<div class="card row"><div><h3>${esc(S.program.cool.name)}</h3><small>${S.program.cool.seconds/60} dk · rahat esneme</small></div>${link(S.program.cool.video,'Soğuma videosu')}</div><p class="notice">${r.kind==='strength'?'Set sonunda 2–3 tekrar gücün kalsın. Ağırlıklar öneridir. ':''}${week===5&&r.kind==='strength'?'Ağırlık artmadıysa 12 tekrar sürdürülebilir. ':''}Son 5 dakikayı soğumaya ayır. Süre yetmezse hareket atla.</p>`}
+function startSession(){let r=routine(selected);if(!r)return;let d=+$('#workday').value;if(d>=0&&logFor(week,d)&&!confirm('Bu gün zaten kayıtlı. Yeni kayıt öncekinin yerini alsın mı?'))return;let steps=[{kind:'warm',name:S.program.warm.name,video:S.program.warm.video,sec:S.program.warm.seconds}];r.items.forEach(id=>{let e=S.program.exercises[id];for(let i=1;i<=e.sets;i++){steps.push({kind:e.kind,e:clone(e),name:e.name,video:e.video,sec:e.kind==='timed'?target(e,week):0,reps:target(e,week),set:i,sets:e.sets});if(e.rest&&(i<e.sets||r.kind==='mobility'))steps.push({kind:'rest',name:'Dinlenme',sec:e.rest})}});steps.push({kind:'cool',name:S.program.cool.name,video:S.program.cool.video,sec:S.program.cool.seconds});S.session={rid:r.id,name:r.name,mode:r.kind,pid:S.programId,w:week,d,started:Date.now(),stepStarted:Date.now(),index:0,steps,records:[],timer:null,kg:'',reps:'',coolSeconds:S.program.cool.seconds};save();render()}
+function current(){return S.session?.steps[S.session.index]}
+function active(){let s=S.session,e=current(),r=routine(s.rid),elapsed=(Date.now()-s.started)/1000;let timer=e.sec>0;let next=s.steps[s.index+1];let totalSets=s.steps.filter(x=>x.e).length,done=s.records.filter(x=>!x.skipped).length;return heading('ANTRENMAN MODU',s.name,`${s.w}. hafta · ${s.d>=0?daynames[s.d]:'Serbest seans'}`)+`<div class="card"><div class="sessiontop"><div><small>SEANS / KALAN SÜRE</small><div class="clock" id="sessionclock">${fmt(1800-elapsed)}</div></div><span class="pill">${done}/${totalSets} set</span></div><div class="bar"><i id="sessionbar" style="width:${Math.min(100,elapsed/18)}%"></i></div><small>30 dakika kesin sınır · son bölüm soğuma</small></div><div class="card hero"><div class="row"><span class="eyebrow">${e.kind==='rest'?'DİNLENME':e.kind==='warm'?'ISINMA':e.kind==='cool'?'SOĞUMA':`SET ${e.set} / ${e.sets}`}</span>${e.video?link(e.video,e.name+' videosu'):''}</div><h1 class="${color(r)}">${esc(e.name)}</h1>${e.e?`<p class="sub">${esc(e.e.note)}</p>`:''}${timer?`<div class="clock" id="stepclock">${fmt(s.timer?Math.max(0,(s.timer-Date.now())/1000):e.sec)}</div><div id="timerstatus" class="sub">${s.timer?'Sayaç çalışıyor':'Hazır olduğunda sayacı başlat.'}</div>${e.kind!=='rest'?`<button class="secondary full" ${action('timer')} ${s.timer?'disabled':''}>Sayacı başlat</button>`:''}`:`<div class="clock">${e.reps}</div><small>hedef tekrar · ${esc(e.e.kg)}</small><div class="fields"><label>Kg / el veya tek dambıl<input id="kg" inputmode="decimal" placeholder="Örn. 4" value="${esc(s.kg)}"></label><label>Yapılan tekrar<input id="reps" type="number" min="0" max="100" value="${esc(s.reps||e.reps)}"></label></div>`}${e.kind==='timed'?`<label>Yapılan süre (sn, isteğe bağlı)<input id="actualsec" type="number" min="0" max="600" value="${esc(s.reps)}" placeholder="Hedef ${e.sec}"></label>`:''}<button class="primary full" ${action('advance')}>${e.kind==='cool'?'Seansı bitir ve kaydet':e.kind==='rest'?'Dinlenmeyi bitir':e.kind==='warm'?'Isınma tamam':'Set tamam ✓'}</button>${e.e?`<button class="secondary full" ${action('skip')}>Seti atla</button>`:''}</div><div class="card"><small>SIRADAKİ</small><h3>${esc(next?.name||'Seans sonu')}</h3>${next?.kind==='rest'&&s.steps[s.index+2]?`<small>Sonrasında ${esc(s.steps[s.index+2].name)}</small>`:''}</div><div class="buttons"><button ${action('finishshort')}>Kısa seans kaydet</button><button class="danger" ${action('discard')}>İptal et</button></div><p class="sub">Video yeni sekmede açılır. Sayaç gerçek zamana göre ilerler; telefon ekranı kapalıyken bildirim garantisi yoktur.</p>`}
+function moveStep(skip=false){let s=S.session,e=current();if(!s||!e)return;if(e.e){let val=e.kind==='reps'?Number($('#reps')?.value!==undefined&&$('#reps').value!==''?$('#reps').value:s.reps!==''?s.reps:e.reps):Number($('#actualsec')?.value||s.reps||(s.timer?Math.min(e.sec,Math.max(0,e.sec-Math.ceil((s.timer-Date.now())/1000))):e.sec));let kg=$('#kg')?.value||s.kg||'';s.records.push({id:e.e.id,name:e.name,kind:e.kind,set:e.set,value:val,kg,skipped:skip,target:e.kind==='reps'?e.reps:e.sec})}if(e.kind==='cool'){finish(false);return}s.index++;s.stepStarted=Date.now();let next=current();s.timer=(next.kind==='rest'||(s.mode==='mobility'&&next.kind==='timed'))?Date.now()+next.sec*1000:null;s.kg=s.records.filter(x=>x.id===next.e?.id&&x.kg!=='').at(-1)?.kg||'';s.reps='';save();render();window.scrollTo(0,0)}
+function finish(short){let s=S.session;if(!s)return;let elapsed=Math.min(1800,Math.round((Date.now()-s.started)/1000)),type=short?'short':(s.steps.filter(x=>x.e).length>s.records.filter(x=>!x.skipped).length?'partial':'full');let l={id:uid(),pid:s.pid,w:s.w,d:s.d,rid:s.rid,name:s.name,date:iso(new Date()),seconds:elapsed,type,records:s.records};if(s.d>=0)S.logs=S.logs.filter(x=>!(x.pid===s.pid&&x.w===s.w&&x.d===s.d));S.logs.push(l);S.session=null;save();tab='progress';render();toast(type==='full'?'Antrenman kaydedildi!':'Seans kaydedildi.');window.scrollTo(0,0)}
+function tick(){if(!S.session)return;let s=S.session,e=current();if(!e)return;let remaining=1800-(Date.now()-s.started)/1000;if(remaining<=0){finish(false);return}if(e.kind!=='cool'&&remaining<=s.coolSeconds){s.index=s.steps.length-1;s.timer=Date.now()+Math.max(0,remaining)*1000;s.stepStarted=Date.now();save();if(tab==='workout')render();toast('Soğuma zamanı. 30 dakikayı aşma.');return}if(e.kind==='rest'&&s.timer&&Date.now()>=s.timer){s.index++;s.stepStarted=Date.now();s.timer=s.mode==='mobility'&&current()?.kind==='timed'?Date.now()+current().sec*1000:null;s.reps='';s.kg=s.records.filter(x=>x.id===current()?.e?.id&&x.kg!=='').at(-1)?.kg||'';save();if(tab==='workout')render();toast('Dinlenme bitti.');return}if(s.mode==='mobility'&&e.kind==='timed'&&s.timer&&Date.now()>=s.timer){moveStep();return}if($('#sessionclock'))$('#sessionclock').textContent=fmt(remaining);if($('#sessionbar'))$('#sessionbar').style.width=Math.min(100,(1800-remaining)/18)+'%';if($('#stepclock')&&s.timer){$('#stepclock').textContent=fmt((s.timer-Date.now())/1000);if(Date.now()>=s.timer)$('#timerstatus').textContent='Süre doldu. Seti tamamlayabilirsin.'}}
+setInterval(tick,500);
+function progressView(){let total=planned().length,done=completed(),logs=S.logs.filter(x=>x.pid===S.programId);let sel=window.chartId||Object.keys(S.program.exercises)[0];if(!S.program.exercises[sel])sel=Object.keys(S.program.exercises)[0];let series=logs.flatMap(l=>{let rec=l.records.filter(x=>x.id===sel&&!x.skipped);if(!rec.length)return [];let max=Math.max(...rec.map(x=>x.value));let kg=rec.filter(x=>x.kg!=='').at(-1)?.kg;return [{date:l.date,v:max,kg}] }).slice(-8);let max=Math.max(1,...series.map(x=>x.v));return heading('GELİŞİM / TAKİP','Gelişim',`${done} / ${total} planlı seans tamamlandı`)+`<div class="card"><div class="row"><b>Devamlılık</b><span class="pill">${Math.round(done/Math.max(1,total)*100)}%</span></div><div class="bar"><i style="width:${done/Math.max(1,total)*100}%"></i></div><div class="track"><span></span>${shortdays.map(d=>`<span>${d}</span>`).join('')}${Array.from({length:S.program.weeks},(_,i)=>`<span>${i+1}. hf</span>${schedule(i+1).map((id,d)=>id?`<button ${action('mark',`data-w="${i+1}" data-d="${d}"`)} aria-label="${i+1}. hafta ${daynames[d]}" class="${logFor(i+1,d)?'checked':''}">${logFor(i+1,d)?'✓':'·'}</button>`:'<span class="blank">–</span>').join('')}`).join('')}</div><small>Planlı seansları elle de işaretleyebilirsin. Detaylı kaydı olan seansı silmeden önce onay istenir.</small></div><div class="card"><h3>Gelişim planı</h3><table><thead><tr><th>Hafta</th><th>Tekrar</th><th>Plank</th><th>Hang</th><th>Efor</th></tr></thead><tbody>${Array.from({length:S.program.weeks},(_,i)=>{let p=prog(i+1);return `<tr><td>${i+1}</td><td>${p.reps}</td><td>${p.plank} sn</td><td>${p.hang} sn</td><td>${p.effort}/10</td></tr>`}).join('')}</tbody></table><p class="sub">Her hareket 2 set. 5. haftada yalnızca son iki seansta 12 temiz tekrar ve 2–3 tekrar yedek kapasite varsa ağırlığı artırmayı dene. Yeni yükle 8 tekrar olmuyorsa eskiye dön. Gerekirse 12–15 tekrar yap. Hedefler esnek.</p></div><div class="card"><h3>Hareket gelişimi</h3><label>Egzersiz<select id="chartselect">${Object.values(S.program.exercises).map(e=>`<option value="${esc(e.id)}" ${e.id===sel?'selected':''}>${esc(e.name)}</option>`).join('')}</select></label>${series.length?`<div class="chart">${series.map(x=>`<div><small>${x.v}</small><i style="height:${x.v/max*65}%"></i><small>${esc(x.date.slice(5))}</small></div>`).join('')}</div><small>Son 8 kayıt · seanstaki en yüksek ${S.program.exercises[sel].kind==='reps'?'tekrar':'süre (sn)'}</small><table><tr><th>Tarih</th><th>En yüksek</th><th>Kg (son set)</th></tr>${series.slice().reverse().map(x=>`<tr><td>${esc(x.date)}</td><td>${x.v}</td><td>${esc(x.kg||'—')}</td></tr>`).join('')}</table>`:'<p class="muted">İlk set kayıtlarından sonra grafik oluşacak.</p>'}</div><div class="card"><h3>İlk hafta / son hafta</h3><small>Aynı koşullarda, maksimuma zorlamadan.</small>${['Squat (kg / tekrar)','Plank (sn)'].map((x,i)=>`<div><p>${x}</p><div class="fields">${[0,1].map(j=>`<label>${j?'Son':'İlk'} hafta<input data-measure="${i}-${j}" value="${esc(S.measure[S.programId]?.[i+'-'+j]||'')}"></label>`).join('')}</div></div>`).join('')}</div><div class="card"><h3>Son antrenmanlar</h3>${logs.length?logs.slice().reverse().slice(0,12).map(l=>`<details><summary>${esc(l.date)} · ${esc(l.name)} <small>${l.type==='short'?'Kısa':l.type==='partial'?'Eksik set':l.type==='manual'?'Elle':'Tam'} · ${fmt(l.seconds)}</small></summary>${l.records.map(x=>`<p class="sub">${esc(x.name)} · set ${x.set} · ${x.skipped?'Atlandı':`${x.value} ${x.kind==='reps'?'tekrar':'sn'} ${x.kg?'· '+esc(x.kg)+' kg':''}`}</p>`).join('')||'<small>Set detayı yok.</small>'}</details>`).join(''):'<p class="muted">Henüz kayıt yok.</p>'}</div>`}
+function settings(){return heading('KİŞİSEL ALAN','Ayarlar','Programını değiştir, verilerini yanında tut.')+(!storageOK?'<div class="notice">Bu tarayıcı yerel kaydı desteklemiyor olabilir. Yedek al.</div>':'')+`<div class="card"><h3>Başlangıç tarihi</h3><p class="sub">Programın 1. haftasının pazartesi günü. Geçmiş seans kayıtları hafta/gün numarasına bağlı kalır.</p><label>Pazartesi<input id="startdate" type="date" value="${esc(S.start)}"></label><button ${action('startdate')}>Tarihi kaydet</button></div><div class="card"><h3>Program editörü</h3><p class="sub">Hareketleri, videoları, süreleri ve haftalık planı değiştir. Değişiklikler bu cihazda saklanır.</p><button class="primary full" ${action('edit')}>Programı düzenle</button><div class="buttons" style="margin-top:10px"><button ${action('exportprogram')}>Program JSON</button><button ${action('importprogram')}>Program yükle</button></div></div>${editing?editor():''}<div class="card"><h3>Program arşivi</h3>${S.archive.length?S.archive.map((a,i)=>`<div class="row"><div><b>${esc(a.program.name)}</b><br><small>${esc(a.start)} · ${S.logs.filter(l=>l.pid===a.id).length} kayıt</small></div><button ${action('restorearchive',`data-i="${i}"`)}>Aç</button></div><hr>`).join(''):'<p class="muted">Yeni program başlattığında önceki program burada kalır.</p>'}</div><div class="card"><h3>Veri yedekleme</h3><p class="sub">Kayıtlar yalnızca bu tarayıcıda. Telefon değiştirirken veya tarayıcı verilerini silmeden önce yedek al.</p><div class="buttons"><button ${action('backup')}>Yedeği indir</button><button ${action('restore')}>Yedek yükle</button></div></div><div class="card"><h3>Ana ekrana ekle</h3><p class="sub">HTTPS üzerinden yayınlandıktan sonra iPhone: Safari → Paylaş → Ana Ekrana Ekle. Android: Chrome → Menü → Uygulamayı yükle / Ana ekrana ekle. Videolar için internet gerekir.</p><small id="installstatus">${location.protocol==='file:'?'Yerel önizleme: çevrimdışı PWA kurulumu için HTTPS gerekir.':'Uygulama kabuğu çevrimdışı kullanım için hazırlanır.'}</small></div><div class="notice">Keskin ağrı, baş dönmesi, göğüs ağrısı veya olağan dışı nefes darlığında dur; ciddi belirtilerde acil yardım al. Sakatlık veya sağlık sorunu varsa önce uzmana danış.</div>`}
+function editor(){let p=editing;return `<div class="card editor" id="editor"><h3>Programı düzenle</h3><label>Program adı<input data-path="name" value="${esc(p.name)}"></label><label>Hafta sayısı<input data-path="weeks" type="number" min="1" max="52" value="${p.weeks}"></label>${['warm','cool'].map(k=>`<details><summary>${k==='warm'?'Isınma':'Soğuma'}</summary><label>Ad<input data-path="${k}.name" value="${esc(p[k].name)}"></label><label>Süre (sn)<input data-path="${k}.seconds" type="number" value="${p[k].seconds}"></label><label>YouTube URL<input data-path="${k}.video" value="${esc(p[k].video)}"></label></details>`).join('')}<hr><h3>Hareketler</h3>${Object.values(p.exercises).map(e=>`<details><summary>${esc(e.name)}</summary><label>Hareket adı<input data-path="exercises.${e.id}.name" value="${esc(e.name)}"></label><label>Video URL<input data-path="exercises.${e.id}.video" value="${esc(e.video)}"></label><label>Ağırlık önerisi<input data-path="exercises.${e.id}.kg" value="${esc(e.kg)}"></label><label>Form notu<textarea data-path="exercises.${e.id}.note">${esc(e.note)}</textarea></label><div class="fields"><label>Tür<select data-path="exercises.${e.id}.kind"><option value="reps" ${e.kind==='reps'?'selected':''}>Tekrar</option><option value="timed" ${e.kind==='timed'?'selected':''}>Süre</option></select></label>${[['sets','Set'],['reps','Tekrar (8 = progresyon)'],['seconds','Süre (sn)'],['rest','Dinlenme (sn)']].map(([k,n])=>`<label>${n}<input type="number" data-path="exercises.${e.id}.${k}" value="${e[k]}"></label>`).join('')}</div><button class="danger" ${action('delex',`data-id="${esc(e.id)}"`)}>Hareketi sil</button></details>`).join('')}<button class="full" ${action('addex')}>+ Hareket ekle</button><hr><h3>Rutinler</h3>${p.routines.map((r,i)=>`<details><summary>${esc(r.name)}</summary><label>Ad<input data-path="routines.${i}.name" value="${esc(r.name)}"></label><div class="fields"><label>Tür<select data-path="routines.${i}.kind"><option value="strength" ${r.kind==='strength'?'selected':''}>Kuvvet</option><option value="mobility" ${r.kind==='mobility'?'selected':''}>Mobilite</option></select></label><label>Renk<select data-path="routines.${i}.color">${['green','purple','blue'].map(c=>`<option ${r.color===c?'selected':''}>${c}</option>`).join('')}</select></label></div>${r.items.map((id,j)=>`<div class="row"><select aria-label="Hareket ${j+1}" data-path="routines.${i}.items.${j}">${Object.values(p.exercises).map(e=>`<option value="${esc(e.id)}" ${e.id===id?'selected':''}>${esc(e.name)}</option>`).join('')}</select><button ${action('moveitem',`data-i="${i}" data-j="${j}" data-dir="-1"`)} ${j===0?'disabled':''}>↑</button><button ${action('moveitem',`data-i="${i}" data-j="${j}" data-dir="1"`)} ${j===r.items.length-1?'disabled':''}>↓</button><button ${action('delitem',`data-i="${i}" data-j="${j}"`)}>×</button></div>`).join('')}<button class="full" ${action('additem',`data-i="${i}"`)}>+ Harekete yer aç</button><button class="danger full" ${action('delroutine',`data-i="${i}"`)}>Rutini sil</button></details>`).join('')}<button class="full" ${action('addroutine')}>+ Rutin oluştur</button><hr><h3>Haftalık takvim</h3><small>Döngüdeki haftalar sırayla tekrar eder.</small>${p.schedule.map((s,i)=>`<details><summary>Döngü · ${i+1}. hafta</summary>${s.map((id,d)=>`<label>${daynames[d]}<select data-path="schedule.${i}.${d}"><option value="">Dinlenme</option>${p.routines.map(r=>`<option value="${esc(r.id)}" ${r.id===id?'selected':''}>${esc(r.name)}</option>`).join('')}</select></label>`).join('')}<button ${action('delschedule',`data-i="${i}"`)} ${p.schedule.length===1?'disabled':''}>Haftayı sil</button></details>`).join('')}<button class="full" ${action('addschedule')}>+ Döngü haftası</button><hr><h3>Progresyon</h3><small>Plank / Hang süreleri bu tabloya göre uygulanır. Diğer süreler hareket ayarlarından gelir.</small>${p.progress.map((x,i)=>`<details><summary>${i+1}. hafta</summary><div class="fields">${[['reps','Tekrar'],['plank','Plank (sn)'],['hang','Hang (sn)'],['effort','Efor / 10']].map(([k,n])=>`<label>${n}<input type="number" data-path="progress.${i}.${k}" value="${x[k]}"></label>`).join('')}</div></details>`).join('')}<button ${action('addprogress')} class="full">+ Progresyon haftası</button><button class="primary full" ${action('saveedit')}>Bu programı güncelle</button><button class="full" ${action('newedit')}>Yeni program olarak başlat ve eskisini arşivle</button><button class="secondary full" ${action('canceledit')}>Vazgeç</button></div>`}
+function valid(p){let err=(m)=>{throw Error(m)}, integer=(n,min,max)=>Number.isInteger(n)&&n>=min&&n<=max, url=u=>{try{let a=new URL(u);return a.protocol==='https:'&&['www.youtube.com','youtube.com','youtu.be','m.youtube.com'].includes(a.hostname)}catch{return false}};if(!p||typeof p.name!=='string'||!p.name.trim()||!integer(p.weeks,1,52))err('Program adı ve hafta sayısı geçersiz.');for(let k of ['warm','cool'])if(!p[k]||!integer(p[k].seconds,1,900)||!url(p[k].video)||typeof p[k].name!=='string')err('Isınma / soğuma süresi veya YouTube adresi geçersiz.');if(p.warm.seconds+p.cool.seconds>=1800)err('Isınma ve soğuma toplamı 30 dakikadan kısa olmalı.');if(!p.exercises||!Object.keys(p.exercises).length)err('En az bir hareket gerekli.');for(let [id,e] of Object.entries(p.exercises)){if(!/^[a-zA-Z0-9_-]+$/.test(id)||id!==e.id||typeof e.name!=='string'||!e.name.trim()||!url(e.video)||!['timed','reps'].includes(e.kind)||!integer(e.sets,1,10)||!integer(e.reps,1,100)||!integer(e.seconds,e.kind==='timed'?1:0,900)||!integer(e.rest,0,300))err('Hareket ayarlarını kontrol et: '+id)}if(!Array.isArray(p.routines)||!p.routines.length||new Set(p.routines.map(r=>r.id)).size!==p.routines.length)err('En az bir benzersiz rutin gerekli.');for(let r of p.routines)if(!/^[a-zA-Z0-9_-]+$/.test(r.id)||typeof r.name!=='string'||!r.name.trim()||!['strength','mobility'].includes(r.kind)||!Array.isArray(r.items)||!r.items.length||r.items.some(id=>!Object.hasOwn(p.exercises,id)))err('Rutin ayarları eksik: '+r.name);if(!Array.isArray(p.schedule)||!p.schedule.length||!p.schedule.some(w=>w.some(Boolean))||p.schedule.some(w=>!Array.isArray(w)||w.length!==7||w.some(id=>id!==''&&!p.routines.some(r=>r.id===id))))err('Takvim 7 günlük haftalardan oluşmalı ve en az bir antrenman içermeli.');if(!Array.isArray(p.progress)||!p.progress.length||p.progress.some(x=>!integer(x.reps,1,100)||!integer(x.plank,1,900)||!integer(x.hang,1,900)||!integer(x.effort,1,10)))err('Progresyon değerleri geçersiz.');return p}
+function setPath(o,path,val){let keys=path.split('.');for(let k of keys.slice(0,-1))o=o[k];o[keys.at(-1)]=val}
+function archiveCurrent(){S.archive=S.archive.filter(a=>a.id!==S.programId);S.archive.push({id:S.programId,program:clone(S.program),start:S.start})}
+function applyProgram(p,isNew){valid(p);if(S.session)throw Error('Önce açık antrenmanı bitir veya iptal et.');if(isNew){archiveCurrent();S.programId=uid();S.start=monday()}S.program=clone(p);editing=null;week=1;selected=p.routines[0].id;slot=null;save();render();toast(isNew?'Yeni program hazır.':'Program güncellendi.')}
+function download(obj,name){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(obj,null,2)],{type:'application/json'}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+function filePick(fn){let inp=document.createElement('input');inp.type='file';inp.accept='.json,application/json';inp.onchange=async()=>{try{if(inp.files[0])fn(JSON.parse(await inp.files[0].text()))}catch(e){toast('Yüklenemedi: '+e.message)}};inp.click()}
+function editRefresh(el){let open=[...document.querySelectorAll('#editor details')].filter(x=>x.open).map(x=>x.querySelector('summary').textContent);render();document.querySelectorAll('#editor details').forEach(x=>{if(open.includes(x.querySelector('summary').textContent))x.open=true});}
+document.addEventListener('input',ev=>{let e=ev.target;if(e.dataset.path&&editing)setPath(editing,e.dataset.path,e.type==='number'?Number(e.value):e.value);if(e.dataset.measure){S.measure[S.programId]??={};S.measure[S.programId][e.dataset.measure]=e.value;save()}if(S.session){if(e.id==='kg'){S.session.kg=e.value;save()}if(e.id==='reps'||e.id==='actualsec'){S.session.reps=e.value;save()}}});
+document.addEventListener('change',ev=>{let e=ev.target;if(e.id==='workweek'){week=+e.value;slot=null;render()}if(e.id==='chartselect'){window.chartId=e.value;render()}if(e.dataset.path&&editing)setPath(editing,e.dataset.path,e.type==='number'?Number(e.value):e.value)});
+document.addEventListener('click',ev=>{let b=ev.target.closest('[data-act]');if(!b||b.disabled)return;let a=b.dataset, i=+a.i,j=+a.j,w=+a.w,d=+a.d;try{switch(a.act){case 'nav':go(a.tab);break;case 'week':week=w;render();break;case 'open':selected=a.id;if(a.w)week=w;else{let n=nowSlot();week=Math.max(1,Math.min(S.program.weeks,n.w))}slot=a.d!==undefined?{w,d}:null;go('workout');break;case 'homestart':selected=a.id;week=w;slot={w,d};go('workout');startSession();break;case 'resume':go('workout');break;case 'start':startSession();break;case 'timer':S.session.timer=Date.now()+current().sec*1000;save();render();break;case 'advance':moveStep();break;case 'skip':moveStep(true);break;case 'finishshort':if(confirm('Seansı kısa antrenman olarak kaydet?'))finish(true);break;case 'discard':if(confirm('Bu seansın henüz kaydedilmemiş setleri silinsin mi?')){S.session=null;save();render()}break;case 'mark':{let l=logFor(w,d);if(l){if(l.records.length&&!confirm('Bu seansın detaylı kaydı da silinecek. Emin misin?'))break;S.logs=S.logs.filter(x=>x.id!==l.id)}else{let r=routine(schedule(w)[d]);S.logs.push({id:uid(),pid:S.programId,w,d,rid:r.id,name:r.name,date:iso(new Date()),seconds:0,type:'manual',records:[]})}save();render();break}case 'startdate':{if(S.session)throw Error('Önce antrenmanı bitir.');let v=$('#startdate').value;if(!v||new Date(v+'T12:00:00').getDay()!==1)throw Error('Pazartesi günü seç.');S.start=v;save();render();toast('Başlangıç tarihi kaydedildi.');break}case 'edit':editing=clone(S.program);render();$('#editor').scrollIntoView({behavior:'smooth'});break;case 'canceledit':editing=null;render();break;case 'saveedit':applyProgram(editing,false);break;case 'newedit':if(confirm('Mevcut program arşivlensin ve yeni program başlasın mı?'))applyProgram(editing,true);break;case 'addex':{let id='ex-'+uid();editing.exercises[id]={id,name:'Yeni hareket',kind:'reps',sets:2,reps:8,seconds:0,rest:60,kg:'',note:'',video:'https://www.youtube.com/'};editRefresh();break}case 'delex':if(confirm('Hareket ve rutinlerdeki tüm kullanımları silinsin mi?')){delete editing.exercises[a.id];editing.routines.forEach(r=>r.items=r.items.filter(x=>x!==a.id));editRefresh()}break;case 'addroutine':editing.routines.push({id:'r-'+uid(),name:'Yeni rutin',kind:'strength',color:'green',items:[Object.keys(editing.exercises)[0]].filter(Boolean)});editRefresh();break;case 'delroutine':{let id=editing.routines[i].id;if(confirm('Rutin ve takvimdeki kullanımları silinsin mi?')){editing.routines.splice(i,1);editing.schedule=editing.schedule.map(s=>s.map(x=>x===id?'':x));editRefresh()}break}case 'additem':editing.routines[i].items.push(Object.keys(editing.exercises)[0]||'');editRefresh();break;case 'delitem':editing.routines[i].items.splice(j,1);editRefresh();break;case 'moveitem':{let items=editing.routines[i].items,k=j+ +a.dir;[items[j],items[k]]=[items[k],items[j]];editRefresh();break}case 'addschedule':editing.schedule.push(['','','','','','','']);editRefresh();break;case 'delschedule':editing.schedule.splice(i,1);editRefresh();break;case 'addprogress':editing.progress.push(clone(editing.progress.at(-1)));editRefresh();break;case 'exportprogram':download(S.program,'evde30-program.json');break;case 'importprogram':filePick(p=>{valid(p);editing=clone(p);render();$('#editor').scrollIntoView();toast('Program yüklendi. Güncelle veya yeni program olarak başlat.');});break;case 'backup':download({format:'evde30-v1',state:S},'evde30-yedek-'+iso(new Date())+'.json');break;case 'restore':filePick(b=>{if(b.format!=='evde30-v1'||!b.state||!Array.isArray(b.state.logs)||!Array.isArray(b.state.archive)||!b.state.measure||typeof b.state.programId!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(b.state.start))throw Error('Geçersiz yedek.');valid(b.state.program);b.state.archive.forEach(x=>valid(x.program));if(confirm('Bu cihazdaki veriler yedekle değiştirilsin mi?')){S=b.state;S.session=null;editing=null;week=1;selected=S.program.routines[0].id;slot=null;save();render();toast('Yedek geri yüklendi.')}});break;case 'restorearchive':if(S.session)throw Error('Önce antrenmanı bitir.');if(confirm('Bu arşiv programına dönülsün mü? Mevcut program da arşivlenecek.')){let old=S.archive.splice(i,1)[0];archiveCurrent();S.program=clone(old.program);S.programId=old.id;S.start=old.start;week=1;selected=S.program.routines[0].id;slot=null;editing=null;save();render();toast('Arşiv programı açıldı.')}break}}catch(e){toast(e.message)}});
+if('serviceWorker' in navigator&&location.protocol!=='file:'){navigator.serviceWorker.register('./sw.js').catch(()=>{});}
+render();
+</script></body></html>
